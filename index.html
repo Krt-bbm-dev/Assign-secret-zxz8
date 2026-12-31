@@ -241,12 +241,6 @@
                 <span id="musicIcon">🎵</span>
                 <span id="musicLabel">Music On</span>
             </button>
-
-            <!-- Test 10s Pill -->
-            <button id="test10sBtn" type="button"
-                class="glass-pill px-4 py-2 rounded-full text-xs sm:text-sm font-minimal-en font-medium text-indigo-100 hover:bg-indigo-200/20 transition flex items-center gap-1.5 cursor-pointer">
-                <span>Test 10s</span>
-            </button>
         </div>
     </header>
 
@@ -1298,12 +1292,6 @@
         document.getElementById('musicBtn').addEventListener('click', (e) => {
             e.stopPropagation();
             toggleMusic();
-        });
-
-        document.getElementById('test10sBtn').addEventListener('click', (e) => {
-            e.stopPropagation();
-            if (!soundEnabled) toggleMusic(true);
-            resetToCountdown(Date.now() + 10000, 'Preview Mode: 10 Seconds Remaining');
         });
 
         // Click anywhere on background to trigger gentle pastel fireworks

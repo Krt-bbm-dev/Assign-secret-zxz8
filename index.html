@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en" translate="no">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google" content="notranslate">
     <title>Countdown to New Year 2027</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -189,7 +190,7 @@
             will-change: transform;
         }
         .wish-scroll-track.scrolling {
-            animation: smoothWishScroll 24s linear forwards;
+            animation: smoothWishScroll 34s linear forwards;
         }
         @keyframes smoothWishScroll {
             0% {
@@ -346,8 +347,8 @@
                         เป้าหมายที่ตั้งใจไว้ในปีที่แล้ว ถ้ายังไม่ได้ทำก็ขอให้สำเร็จในปีนี้หนา
                     </p>
                     <div class="pt-6 sm:pt-10">
-                        <p class="font-minimal-th text-xl sm:text-2xl md:text-[28px] font-medium text-pink-100 drop-shadow-[0_0_16px_rgba(252,231,243,0.45)] leading-relaxed">
-                            โดยปีนี้ฉันจะเป็นคนอยู่ข้างๆ เธอ และคอยซัพพอร์ตเธออยู่นะ
+                        <p class="font-minimal-en text-xl sm:text-2xl md:text-[28px] font-medium text-pink-100 drop-shadow-[0_0_16px_rgba(252,231,243,0.45)] leading-relaxed">
+                            This year, I will be the one right by your side, always supporting you.
                         </p>
                     </div>
                 </div>
@@ -1215,13 +1216,13 @@
                 launchFirework(W * 0.25, H * 0.28);
                 launchFirework(W * 0.75, H * 0.26);
                 spawnBurstPetals(null, -10, 14);
-            }, 19000));
+            }, 24000));
 
             // Phase C -> Clear text completely, show ONLY the large 3D Voxel Bouquet
             sequenceTimers.push(setTimeout(() => {
                 wishViewport.classList.add('hidden');
                 startBouquetPhase();
-            }, 27200));
+            }, 37200));
         }
 
         /* =========================================================
